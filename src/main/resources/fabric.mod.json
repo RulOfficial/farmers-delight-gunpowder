@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "farmersdelightgunpowder",
+  "version": "${version}",
+  "name": "Farmers Delight Gunpowder",
+  "description": "Adds saltpeter smelting and a shapeless gunpowder recipe.",
+  "authors": [
+    "Rul"
+  ],
+  "contact": {
+    "issues": "https://github.com/RulOfficial/farmers-delight-gunpowder/issues"
+  },
+  "license": "CC-BY-NC-SA-4.0",
+  "icon": "assets/farmersdelightgunpowder/textures/item/saltpeter.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "rul.farmersdelightgunpowder.FarmersDelightGunpowder"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "farmersdelight": "*"
+  }
+}

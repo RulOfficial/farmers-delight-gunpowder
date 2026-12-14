@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "farmersdelight:rich_soil"
+  },
+  "result": {
+    "id": "farmersdelightgunpowder:saltpeter",
+    "count": 1
+  },
+  "experience": 0.1,
+  "cookingtime": 200
+}
